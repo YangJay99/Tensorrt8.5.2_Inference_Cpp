@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/aiisp_app.dir/main.cpp.o  -o aiisp_app  -Wl,-rpath,/mnt/yjy/share/trt_test/aiisp_project/build/src:/usr/local/cuda/lib64: src/libaiisp_inference.so /usr/lib/aarch64-linux-gnu/libnvinfer.so /usr/local/cuda/lib64/libcudart.so 
